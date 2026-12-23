@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    {
+      "years": 1,
+      "discount_factor": 0.95
+    },
+    {
+      "years": 3,
+      "discount_factor": 0.81
+    },
+    {
+      "years": 5,
+      "discount_factor": 0.67
+    }
+  ],
+  "query_years": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "method": "log-discount"
+}
